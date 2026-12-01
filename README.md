@@ -12,15 +12,13 @@ Monster Codex
  - Git and GitHub
 
 3. Screenshots
-![Screenshot1](./D-D-Monster-Codex/images/screenshot1.png)
-![Screenshot1](https://raw.githubusercontent.com/Lumino-Cipher/D-D-Monster-Codex/main/images/screenshot3.png)
-
-  ![Screenshot2](./D-D-Monster-Codex/images/screenshot2.png)
-  ![Screenshot3](./D-D-Monster-Codex/images/screenshot3.png)
-  ![Screenshot4](./D-D-Monster-Codex/images/screenshot4.png)
-  ![Screenshot5](./D-D-Monster-Codex/images/screenshot5.png)
-  ![Screenshot6](./D-D-Monster-Codex/images/screenshot6.png)
-  ![Screenshot7](./D-D-Monster-Codex/images/screenshot7.png)
+![Screenshot1](https://github.com/Lumino-Cipher/D-D-Monster-Codex/blob/main/D&D%20Monster%20Codex/images/screenshot1.png?raw=true)
+  ![Screenshot2](https://github.com/Lumino-Cipher/D-D-Monster-Codex/blob/main/D&D%20Monster%20Codex/images/screenshot2.png?raw=true)
+  ![Screenshot3](https://github.com/Lumino-Cipher/D-D-Monster-Codex/blob/main/D&D%20Monster%20Codex/images/screenshot3.png?raw=true)
+  ![Screenshot4](https://github.com/Lumino-Cipher/D-D-Monster-Codex/blob/main/D&D%20Monster%20Codex/images/screenshot4.png?raw=true)
+  ![Screenshot5](https://github.com/Lumino-Cipher/D-D-Monster-Codex/blob/main/D&D%20Monster%20Codex/images/screenshot5.png?raw=true)
+  ![Screenshot6](https://github.com/Lumino-Cipher/D-D-Monster-Codex/blob/main/D&D%20Monster%20Codex/images/screenshot5.png?raw=true)
+  ![Screenshot7](https://github.com/Lumino-Cipher/D-D-Monster-Codex/blob/main/D&D%20Monster%20Codex/images/screenshot7.png?raw=true)
 
 5. Features Implemented
  - Dynamic monster retrieval
