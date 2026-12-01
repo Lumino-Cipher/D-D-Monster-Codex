@@ -13,6 +13,8 @@ Monster Codex
 
 3. Screenshots
 ![Screenshot1](./D-D-Monster-Codex/images/screenshot1.png)
+![Screenshot1](https://raw.githubusercontent.com/Lumino-Cipher/D-D-Monster-Codex/main/images/screenshot3.png)
+
   ![Screenshot2](./D-D-Monster-Codex/images/screenshot2.png)
   ![Screenshot3](./D-D-Monster-Codex/images/screenshot3.png)
   ![Screenshot4](./D-D-Monster-Codex/images/screenshot4.png)
