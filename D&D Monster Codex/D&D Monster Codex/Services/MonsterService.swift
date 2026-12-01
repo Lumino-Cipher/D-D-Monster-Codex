@@ -8,13 +8,13 @@
 import Foundation
 
 class MonsterService {
-    func getMonsters(search: String) async throws -> MonsterResponse {
+    func getMonsters(search: String, type: String) async throws -> MonsterResponse {
         let url: URL?
         
         if search.isEmpty {
-            url = URL(string: "https://api.open5e.com/v2/creatures/")
+            url = URL(string: "https://api.open5e.com/v2/creatures/?type=\(type)")
         } else {
-            url = URL(string: "https://api.open5e.com/v2/creatures/?name__icontains=\(search)")
+            url = URL(string: "https://api.open5e.com/v2/creatures/?name__icontains=\(search)&type=\(type)")
         }
         
         guard let url = url else {
@@ -32,5 +32,6 @@ class MonsterService {
         return response
     }
 }
+
 
 

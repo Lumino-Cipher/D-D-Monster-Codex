@@ -2,7 +2,7 @@
 //  MonsterCard.swift
 //  D&D Monster Codex
 //
-//  Created by Andrew Cameron on 11/30/26.
+//  Created by Andrew Cameron.
 //
 
 import SwiftUI
@@ -66,7 +66,7 @@ struct MonsterCard: View {
                     }
                 }
                 if let illustration = monster.illustration {
-                    AsyncImage(url: URL(string: "https://api.open5e.com" + illustration.fileURL)) { image in
+                    AsyncImage(url: URL(string: "https://api.open5e.com" + illustration.fileUrl)) { image in
                         image
                             .resizable()
                             .scaledToFill()

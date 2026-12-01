@@ -35,7 +35,7 @@ struct MonsterSize: Codable {
 
 struct Illustration: Codable {
     let name: String
-    let fileURL: String
+    let fileUrl: String
 }
 
 struct MonsterResponse: Codable {

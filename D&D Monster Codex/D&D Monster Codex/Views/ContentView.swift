@@ -2,7 +2,7 @@
 //  ContentView.swift
 //  D&D Monster Codex
 //
-//  Created by Andrew Cameron on 11/30/26.
+//  Created by Andrew Cameron.
 //
 
 import SwiftUI
@@ -10,6 +10,9 @@ import SwiftUI
 struct ContentView: View {
     @State private var monsters: [Monster] = []
     @State private var searchText: String = ""
+    @State private var selectedMonsterType: String = ""
+    
+    let monsterTypes = ["Aberration", "Beast", "Celestial", "Construct", "Dragon", "Elemental", "Fey", "Fiend", "Giant", "Humanoid", "Monstrosity", "Ooze", "Plant", "Undead", ""]
     
     // Theme colors
     let deepCharcoal = Color(red: 23/255, green: 27/255, blue: 34/255)
@@ -33,6 +36,11 @@ struct ContentView: View {
                 .foregroundStyle(mutedGold)
                 .padding()
                 
+                MonsterTypePicker(
+                    selectedMonsterType: $selectedMonsterType,
+                    monsterTypes: monsterTypes
+                )
+                
                 if !monsters.isEmpty {
                     let len = min(monsters.count, 20)
                     ForEach(0..<len, id: \.self) {index in
@@ -45,11 +53,15 @@ struct ContentView: View {
             }
         }
             
-        .task (id: searchText) {
-            try? await Task.sleep(for: .milliseconds(500))
+        .task (id: searchText + selectedMonsterType) {
+            do {
+                try await Task.sleep(for: .milliseconds(500))
+            } catch {
+                return
+            }
             do {
                 let service = MonsterService()
-                let response = try await service.getMonsters(search: searchText)
+                let response = try await service.getMonsters(search: searchText, type: selectedMonsterType.lowercased())
                 monsters = response.results
             } catch {
                 print("Error: ", error)
