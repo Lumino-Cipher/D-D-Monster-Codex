@@ -1,0 +1,546 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		D63991C630BDD44F007A530A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D63991AC30BDD448007A530A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D63991B330BDD448007A530A;
+			remoteInfo = "D&D Monster Codex";
+		};
+		D63991D030BDD44F007A530A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D63991AC30BDD448007A530A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D63991B330BDD448007A530A;
+			remoteInfo = "D&D Monster Codex";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		D63991B430BDD448007A530A /* D&D Monster Codex.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "D&D Monster Codex.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D63991C530BDD44F007A530A /* D&D Monster CodexTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "D&D Monster CodexTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D63991CF30BDD44F007A530A /* D&D Monster CodexUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "D&D Monster CodexUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		D63991B630BDD448007A530A /* D&D Monster Codex */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "D&D Monster Codex";
+			sourceTree = "<group>";
+		};
+		D63991C830BDD44F007A530A /* D&D Monster CodexTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "D&D Monster CodexTests";
+			sourceTree = "<group>";
+		};
+		D63991D230BDD44F007A530A /* D&D Monster CodexUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "D&D Monster CodexUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D63991B130BDD448007A530A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D63991C230BDD44F007A530A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D63991CC30BDD44F007A530A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D63991AB30BDD448007A530A = {
+			isa = PBXGroup;
+			children = (
+				D63991B630BDD448007A530A /* D&D Monster Codex */,
+				D63991C830BDD44F007A530A /* D&D Monster CodexTests */,
+				D63991D230BDD44F007A530A /* D&D Monster CodexUITests */,
+				D63991B530BDD448007A530A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D63991B530BDD448007A530A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D63991B430BDD448007A530A /* D&D Monster Codex.app */,
+				D63991C530BDD44F007A530A /* D&D Monster CodexTests.xctest */,
+				D63991CF30BDD44F007A530A /* D&D Monster CodexUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D63991B330BDD448007A530A /* D&D Monster Codex */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D63991D930BDD44F007A530A /* Build configuration list for PBXNativeTarget "D&D Monster Codex" */;
+			buildPhases = (
+				D63991B030BDD448007A530A /* Sources */,
+				D63991B130BDD448007A530A /* Frameworks */,
+				D63991B230BDD448007A530A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				D63991B630BDD448007A530A /* D&D Monster Codex */,
+			);
+			name = "D&D Monster Codex";
+			packageProductDependencies = (
+			);
+			productName = "D&D Monster Codex";
+			productReference = D63991B430BDD448007A530A /* D&D Monster Codex.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D63991C430BDD44F007A530A /* D&D Monster CodexTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D63991DC30BDD44F007A530A /* Build configuration list for PBXNativeTarget "D&D Monster CodexTests" */;
+			buildPhases = (
+				D63991C130BDD44F007A530A /* Sources */,
+				D63991C230BDD44F007A530A /* Frameworks */,
+				D63991C330BDD44F007A530A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D63991C730BDD44F007A530A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D63991C830BDD44F007A530A /* D&D Monster CodexTests */,
+			);
+			name = "D&D Monster CodexTests";
+			packageProductDependencies = (
+			);
+			productName = "D&D Monster CodexTests";
+			productReference = D63991C530BDD44F007A530A /* D&D Monster CodexTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D63991CE30BDD44F007A530A /* D&D Monster CodexUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D63991DF30BDD44F007A530A /* Build configuration list for PBXNativeTarget "D&D Monster CodexUITests" */;
+			buildPhases = (
+				D63991CB30BDD44F007A530A /* Sources */,
+				D63991CC30BDD44F007A530A /* Frameworks */,
+				D63991CD30BDD44F007A530A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D63991D130BDD44F007A530A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D63991D230BDD44F007A530A /* D&D Monster CodexUITests */,
+			);
+			name = "D&D Monster CodexUITests";
+			packageProductDependencies = (
+			);
+			productName = "D&D Monster CodexUITests";
+			productReference = D63991CF30BDD44F007A530A /* D&D Monster CodexUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D63991AC30BDD448007A530A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					D63991B330BDD448007A530A = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					D63991C430BDD44F007A530A = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = D63991B330BDD448007A530A;
+					};
+					D63991CE30BDD44F007A530A = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = D63991B330BDD448007A530A;
+					};
+				};
+			};
+			buildConfigurationList = D63991AF30BDD448007A530A /* Build configuration list for PBXProject "D&D Monster Codex" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D63991AB30BDD448007A530A;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D63991B530BDD448007A530A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D63991B330BDD448007A530A /* D&D Monster Codex */,
+				D63991C430BDD44F007A530A /* D&D Monster CodexTests */,
+				D63991CE30BDD44F007A530A /* D&D Monster CodexUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D63991B230BDD448007A530A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D63991C330BDD44F007A530A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D63991CD30BDD44F007A530A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D63991B030BDD448007A530A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D63991C130BDD44F007A530A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D63991CB30BDD44F007A530A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D63991C730BDD44F007A530A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D63991B330BDD448007A530A /* D&D Monster Codex */;
+			targetProxy = D63991C630BDD44F007A530A /* PBXContainerItemProxy */;
+		};
+		D63991D130BDD44F007A530A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D63991B330BDD448007A530A /* D&D Monster Codex */;
+			targetProxy = D63991D030BDD44F007A530A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		D63991D730BDD44F007A530A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.8;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D63991D830BDD44F007A530A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.8;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		D63991DA30BDD44F007A530A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "D&D Monster Codex/D_D_Monster_Codex.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"D&D Monster Codex/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "AppTeamCarolina.D-D-Monster-Codex";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		D63991DB30BDD44F007A530A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "D&D Monster Codex/D_D_Monster_Codex.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"D&D Monster Codex/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "AppTeamCarolina.D-D-Monster-Codex";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		D63991DD30BDD44F007A530A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.8;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "AppTeamCarolina.D-D-Monster-CodexTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/D&D Monster Codex.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/D&D Monster Codex";
+			};
+			name = Debug;
+		};
+		D63991DE30BDD44F007A530A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.8;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "AppTeamCarolina.D-D-Monster-CodexTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/D&D Monster Codex.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/D&D Monster Codex";
+			};
+			name = Release;
+		};
+		D63991E030BDD44F007A530A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "AppTeamCarolina.D-D-Monster-CodexUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = "D&D Monster Codex";
+			};
+			name = Debug;
+		};
+		D63991E130BDD44F007A530A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "AppTeamCarolina.D-D-Monster-CodexUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = "D&D Monster Codex";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D63991AF30BDD448007A530A /* Build configuration list for PBXProject "D&D Monster Codex" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D63991D730BDD44F007A530A /* Debug */,
+				D63991D830BDD44F007A530A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D63991D930BDD44F007A530A /* Build configuration list for PBXNativeTarget "D&D Monster Codex" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D63991DA30BDD44F007A530A /* Debug */,
+				D63991DB30BDD44F007A530A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D63991DC30BDD44F007A530A /* Build configuration list for PBXNativeTarget "D&D Monster CodexTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D63991DD30BDD44F007A530A /* Debug */,
+				D63991DE30BDD44F007A530A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D63991DF30BDD44F007A530A /* Build configuration list for PBXNativeTarget "D&D Monster CodexUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D63991E030BDD44F007A530A /* Debug */,
+				D63991E130BDD44F007A530A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D63991AC30BDD448007A530A /* Project object */;
+}
