@@ -12,8 +12,9 @@ Monster Codex
  - Git and GitHub
 
 3. Screenshots
+  ![Screenshot1](images/screenshot1.png)
 
-4. Features Implemented
+5. Features Implemented
  - Dynamic monster retrieval
  - Search by monster name
  - Filter by creature type
