@@ -12,7 +12,7 @@ Monster Codex
  - Git and GitHub
 
 3. Screenshots
-  ![Screenshot1](images/screenshot1.png)
+  ![Screenshot1](D-D-Monster-Codex/images/screenshot1.png)
 
 5. Features Implemented
  - Dynamic monster retrieval
